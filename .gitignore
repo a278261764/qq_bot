@@ -1,0 +1,84 @@
+# ============================================================
+# AstrBot + NapCat QQ Bot - .gitignore
+# ============================================================
+
+# --- NapCat Local Install (Docker 镜像已包含, 无需入库) ---
+napcatqq/
+
+# --- NapCat Docker Runtime (运行时生成的配置和日志) ---
+napcat/
+
+# --- QQ Runtime Data (登录凭证、数据库、聊天缓存) ---
+ntqq/
+
+# --- Claude Code Local Settings ---
+.claude/
+
+# --- Sensitive AstrBot Config (包含 API Key) ---
+# 如需分享配置模板, 请手动创建 cmd_config.example.json
+AstrBot/data/cmd_config.json
+
+# --- Database Files ---
+*.db
+*.db-shm
+*.db-wal
+*.db-first.material
+*.db-last.material
+*.sqlite
+
+# --- AstrBot Runtime Data ---
+AstrBot/data/temp/
+AstrBot/data/site-packages/
+AstrBot/data/dist/
+AstrBot/data/dashboard.zip
+AstrBot/data/attachments/
+AstrBot/data/webchat/
+AstrBot/data/t2i_templates/
+AstrBot/data/plugins/
+AstrBot/data/skills/
+AstrBot/data/knowledge_base/
+AstrBot/data/config/
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# --- Environment / Secrets ---
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# --- Docker ---
+docker-compose.override.yml
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Archives ---
+*.zip
+*.tar.gz
+*.7z
